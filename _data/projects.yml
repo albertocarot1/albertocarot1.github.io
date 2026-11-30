@@ -87,9 +87,12 @@ current_projects:
       - platform: "youtube"
         icon: "fab fa-youtube"
         url: "https://www.youtube.com/watch?v=ycRdNK_0c1s"
+      - platform: "bandcamp"
+        icon: "fab fa-bandcamp"
+        url: "https://heavybalera.bandcamp.com/"
 
   - name: "Sand Monolith"
-    years: "2020-present"
+    years: "2021-present"
     genre: "Doom/stoner metal"
     description: "Lyrics in English."
     link: ""
@@ -100,7 +103,16 @@ current_projects:
       - lyricist
       - producer
       - mixing_engineer
-    socials: []
+    socials:
+      - platform: "instagram"
+        icon: "fab fa-instagram"
+        url: "https://www.instagram.com/sand_monolith_band/"
+      - platform: "youtube"
+        icon: "fab fa-youtube"
+        url: "https://www.youtube.com/@sand_monolith_band"
+      - platform: "bandcamp"
+        icon: "fab fa-bandcamp"
+        url: "https://sandmonolith.bandcamp.com/"
 
   - name: "Rotation Stage San Marino"
     years: "2024-present"
