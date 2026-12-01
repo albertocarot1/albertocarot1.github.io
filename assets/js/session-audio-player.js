@@ -1,4 +1,5 @@
 (function () {
+  const isItalian = document.documentElement.lang === 'it';
   const players = Array.from(document.querySelectorAll('[data-audio-player]'));
   let activeAudio = null;
 
@@ -36,7 +37,10 @@
 
     const setPlaying = (playing) => {
       playIcon.textContent = playing ? 'Ⅱ' : '▶';
-      playButton.setAttribute('aria-label', `${playing ? 'Pause' : 'Play'} sample ${sampleTitle}`);
+      const action = isItalian
+        ? (playing ? 'Metti in pausa' : 'Riproduci')
+        : (playing ? 'Pause' : 'Play');
+      playButton.setAttribute('aria-label', `${action} ${isItalian ? "l'esempio" : 'sample'} ${sampleTitle}`);
     };
 
     const updateVariantControls = () => {
@@ -44,17 +48,23 @@
         const field = control.dataset.variantControl;
         const otherField = field === 'mix' ? 'grid' : 'mix';
         const value = selectedVariant[field];
-        const label = field === 'grid' ? (value ? 'grid' : 'no grid') : value;
+        const label = field === 'grid'
+          ? (isItalian ? (value ? 'con griglia' : 'senza griglia') : (value ? 'grid' : 'no grid'))
+          : (isItalian ? (value === 'raw' ? 'grezzo' : 'mixato') : value);
         const hasAlternative = variants.some((variant) => (
           variant[field] !== value && variant[otherField] === selectedVariant[otherField]
         ));
 
         control.textContent = label;
         control.disabled = !hasAlternative;
+        const nextLabel = field === 'grid'
+          ? (isItalian ? (value ? 'senza griglia' : 'con griglia') : (value ? 'no grid' : 'grid'))
+          : (isItalian ? (value === 'raw' ? 'mixato' : 'grezzo') : (value === 'raw' ? 'mixed' : 'raw'));
         const description = hasAlternative
-          ? `Click to switch to ${field === 'grid' ? (value ? 'no grid' : 'grid') : (value === 'raw' ? 'mixed' : 'raw')}`
-          : 'No alternate version available';
-        control.setAttribute('aria-label', `${field === 'grid' ? 'Grid' : 'Mix'}: ${label}. ${description}.`);
+          ? (isItalian ? `Seleziona ${nextLabel}` : `Click to switch to ${nextLabel}`)
+          : (isItalian ? 'Non sono disponibili altre versioni' : 'No alternate version available');
+        const fieldLabel = isItalian ? (field === 'grid' ? 'Griglia' : 'Mix') : (field === 'grid' ? 'Grid' : 'Mix');
+        control.setAttribute('aria-label', `${fieldLabel}: ${label}. ${description}.`);
         control.title = description;
       });
     };
@@ -62,7 +72,9 @@
     const setVolumeOpen = (open) => {
       volume.classList.toggle('is-open', open);
       volumeToggle.setAttribute('aria-expanded', String(open));
-      volumeToggle.setAttribute('aria-label', `${open ? 'Hide' : 'Show'} volume control`);
+      volumeToggle.setAttribute('aria-label', isItalian
+        ? `${open ? 'Nascondi' : 'Mostra'} il controllo del volume`
+        : `${open ? 'Hide' : 'Show'} volume control`);
     };
 
     playButton.addEventListener('click', () => {
@@ -87,7 +99,9 @@
         playRequest.catch((error) => {
           if (audio.src !== requestedSource || error.name === 'AbortError') return;
           if (activeAudio === audio) activeAudio = null;
-          status.textContent = 'Could not play this sample. Check that its MP3 file is available.';
+          status.textContent = isItalian
+            ? 'Impossibile riprodurre questo esempio. Verifica che il file MP3 sia disponibile.'
+            : 'Could not play this sample. Check that its MP3 file is available.';
         });
       }
     });
@@ -132,7 +146,9 @@
                 if (audio.src !== requestedSource || error.name === 'AbortError') return;
                 if (activeAudio === audio) activeAudio = null;
                 setPlaying(false);
-                status.textContent = 'Could not play this sample. Check that its MP3 file is available.';
+                status.textContent = isItalian
+                  ? 'Impossibile riprodurre questo esempio. Verifica che il file MP3 sia disponibile.'
+                  : 'Could not play this sample. Check that its MP3 file is available.';
               });
             }
           }
@@ -191,7 +207,9 @@
       }
       if (activeAudio === audio) activeAudio = null;
       setPlaying(false);
-      status.textContent = 'Could not load this sample. Check that its MP3 file is available.';
+      status.textContent = isItalian
+        ? 'Impossibile caricare questo esempio. Verifica che il file MP3 sia disponibile.'
+        : 'Could not load this sample. Check that its MP3 file is available.';
     });
 
     seek.addEventListener('input', () => {

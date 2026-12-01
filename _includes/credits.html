@@ -108,34 +108,43 @@ Use separate calls for highlights and for testimonials.
 {%- endif -%}
 <div class="testimonial-carousel{% if cr_picks.size > 2 %} testimonial-carousel--controls{% endif %}"{% if cr_picks.size > 2 %} data-testimonial-controls hidden{% endif %}>
 {%- if cr_picks.size > 2 -%}
-<button class="testimonial-control" type="button" data-testimonial-direction="-1" aria-label="Previous highlights"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20"><path d="M14.5 5.5 8 12l6.5 6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<button class="testimonial-control" type="button" data-testimonial-direction="-1" aria-label="{% if page.lang == 'it' %}Evidenze precedenti{% else %}Previous highlights{% endif %}"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20"><path d="M14.5 5.5 8 12l6.5 6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
 {%- endif -%}
 <div class="testimonial-window">
 <ul class="credits-list credits-track{% if cr_picks.size > 2 %} credits-track--moving{% endif %}" data-testimonial-track data-highlight-track style="--testimonial-offset:-{{ cr_card_travel }}%; width:{{ cr_track_width }}%; animation-duration:{{ cr_picks.size | times: 5 }}s">
 {%- for h in cr_picks -%}
+{%- assign localized_title = h.highlight_title | default: h.project -%}
+{%- assign localized_where = h.highlight_where -%}
+{%- assign localized_notes = h.notes -%}
+{%- assign highlight_month = h.date | date: "%m" | minus: 1 -%}
+{%- if page.lang == 'it' -%}
+  {%- assign localized_title = site.data.it.highlight_titles[h.highlight_title] | default: localized_title -%}
+  {%- assign localized_where = site.data.it.highlight_locations[h.highlight_where] | default: localized_where -%}
+  {%- assign localized_notes = site.data.it.live_notes[h.notes] | default: localized_notes -%}
+{%- endif -%}
 <li class="credit" style="flex-basis:calc({{ cr_card_width }}% - var(--testimonial-gap))">
-{%- unless h.date contains "TODO(alberto)" -%}<p class="credit-when"><time datetime="{{ h.date | date: '%Y-%m-%d' }}">{{ h.date | date: "%b %Y" }}</time></p>{%- endunless -%}
+{%- unless h.date contains "TODO(alberto)" -%}<p class="credit-when"><time datetime="{{ h.date | date: '%Y-%m-%d' }}">{% if page.lang == 'it' %}{{ h.date | date: "%d" }} {{ site.data.it.months[highlight_month] }} {{ h.date | date: "%Y" }}{% else %}{{ h.date | date: "%b %Y" }}{% endif %}</time></p>{%- endunless -%}
 <div class="credit-body">
-<p class="credit-title">{{ h.highlight_title | default: h.project }}</p>
-{%- if h.highlight_where -%}{%- unless h.highlight_where contains "TODO(alberto)" -%}<p class="credit-where">{{ h.highlight_where }}</p>{%- endunless -%}
+<p class="credit-title">{{ localized_title }}</p>
+{%- if localized_where -%}{%- unless localized_where contains "TODO(alberto)" -%}<p class="credit-where">{{ localized_where }}</p>{%- endunless -%}
 {%- elsif h.venue and h.city -%}{%- unless h.venue contains "TODO(alberto)" or h.city contains "TODO(alberto)" -%}<p class="credit-where">{{ h.venue }}, {{ h.city }}</p>{%- endunless -%}{%- endif -%}
-{%- if h.notes and h.notes != "" -%}{%- unless h.notes contains "TODO(alberto)" -%}<p class="credit-detail">{{ h.notes }}</p>{%- endunless -%}{%- endif -%}
-{%- if h.youtube_url and h.youtube_url != "" -%}{%- unless h.youtube_url contains "TODO(alberto)" -%}<p class="credit-link"><a href="{{ h.youtube_url }}" target="_blank" rel="noopener">Watch the recording</a></p>{%- endunless -%}{%- endif -%}
+{%- if localized_notes and localized_notes != "" -%}{%- unless localized_notes contains "TODO(alberto)" -%}<p class="credit-detail">{{ localized_notes }}</p>{%- endunless -%}{%- endif -%}
+{%- if h.youtube_url and h.youtube_url != "" -%}{%- unless h.youtube_url contains "TODO(alberto)" -%}<p class="credit-link"><a href="{{ h.youtube_url }}" target="_blank" rel="noopener">{% if page.lang == 'it' %}Guarda il video{% else %}Watch the recording{% endif %}</a></p>{%- endunless -%}{%- endif -%}
 </div>
 </li>
 {%- endfor -%}
 </ul>
 </div>
 {%- if cr_picks.size > 2 -%}
-<button class="testimonial-control" type="button" data-testimonial-direction="1" aria-label="Next highlights"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20"><path d="m9.5 5.5 6.5 6.5-6.5 6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<button class="testimonial-control" type="button" data-testimonial-direction="1" aria-label="{% if page.lang == 'it' %}Evidenze successive{% else %}Next highlights{% endif %}"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20"><path d="m9.5 5.5 6.5 6.5-6.5 6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
 {%- endif -%}
 </div>
 {%- endif -%}
 {%- if cr_bill_count > 0 -%}
-<p class="credits-bills"><strong>Shared stages with</strong> {{ cr_bills }}.</p>
-{% if include.more != false %}<p class="credits-more"><a href="{{ '/live/' | relative_url }}">See all lives</a></p>{% endif %}
+<p class="credits-bills"><strong>{% if page.lang == 'it' %}Ho condiviso il palco con{% else %}Shared stages with{% endif %}</strong> {{ cr_bills }}.</p>
+{% if include.more != false %}<p class="credits-more"><a href="{% if page.lang == 'it' %}{{ '/it/live/' | relative_url }}{% else %}{{ '/live/' | relative_url }}{% endif %}">{% if page.lang == 'it' %}Vedi tutti i concerti{% else %}See all lives{% endif %}</a></p>{% endif %}
 {%- elsif cr_picks.size > 0 and include.more != false -%}
-<p class="credits-more"><a href="{{ '/live/' | relative_url }}">See every concert in the live archive</a></p>
+<p class="credits-more"><a href="{% if page.lang == 'it' %}{{ '/it/live/' | relative_url }}{% else %}{{ '/live/' | relative_url }}{% endif %}">{% if page.lang == 'it' %}Vedi tutti i concerti nell'archivio live{% else %}See every concert in the live archive{% endif %}</a></p>
 {%- endif -%}
 </div>
 {%- endif -%}
@@ -150,7 +159,7 @@ Use separate calls for highlights and for testimonials.
 {%- if include.home_strip -%}
 <div class="testimonial-carousel{% if cr.testimonials.size > 2 %} testimonial-carousel--controls{% endif %}"{% if cr.testimonials.size > 2 %} data-testimonial-controls hidden{% endif %}>
 {%- if cr.testimonials.size > 2 -%}
-<button class="testimonial-control" type="button" data-testimonial-direction="-1" aria-label="Previous testimonials"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20"><path d="M14.5 5.5 8 12l6.5 6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<button class="testimonial-control" type="button" data-testimonial-direction="-1" aria-label="{% if page.lang == 'it' %}Testimonianze precedenti{% else %}Previous testimonials{% endif %}"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20"><path d="M14.5 5.5 8 12l6.5 6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
 {%- endif -%}
 <div class="testimonial-window">
 <div class="credits-track{% if cr.testimonials.size > 2 %} credits-track--moving{% endif %}" data-testimonial-track style="--testimonial-offset:-{{ cr_quote_travel }}%; width:{{ cr.testimonials.size | times: 50 }}%; animation-duration:{{ cr.testimonials.size | times: 5 }}s">
@@ -165,7 +174,7 @@ Use separate calls for highlights and for testimonials.
 </div>
 </div>
 {%- if cr.testimonials.size > 2 -%}
-<button class="testimonial-control" type="button" data-testimonial-direction="1" aria-label="Next testimonials"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20"><path d="m9.5 5.5 6.5 6.5-6.5 6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<button class="testimonial-control" type="button" data-testimonial-direction="1" aria-label="{% if page.lang == 'it' %}Testimonianze successive{% else %}Next testimonials{% endif %}"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20"><path d="m9.5 5.5 6.5 6.5-6.5 6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
 {%- endif -%}
 </div>
 </div>

@@ -1,15 +1,39 @@
-{% assign root_url = '/' | relative_url %}
+{% if page.lang == 'it' %}
+  {% assign root_url = '/it/' | relative_url %}
+{% else %}
+  {% assign root_url = '/' | relative_url %}
+{% endif %}
 <header class="site-header">
-  <a class="site-brand" href="{{ root_url }}#home" aria-label="Alberto Caroli — Home"><span>Alberto</span> <span>Caroli</span></a>
-  <nav class="site-nav" aria-label="Main navigation">
+  <a class="site-brand" href="{{ root_url }}#home" aria-label="{% if page.lang == 'it' %}Alberto Caroli — Pagina iniziale{% else %}Alberto Caroli — Home{% endif %}"><span>Alberto</span> <span>Caroli</span></a>
+  <nav class="site-nav" aria-label="{% if page.lang == 'it' %}Navigazione principale{% else %}Main navigation{% endif %}">
     {% for item in site.data.navigation.main %}
+      {% assign nav_title = item.title %}
+      {% assign nav_url = item.url %}
+      {% if page.lang == 'it' %}
+        {% case item.slug %}
+          {% when 'home' %}{% assign nav_title = 'Home' %}
+          {% when 'about' %}{% assign nav_title = 'Chi sono' %}
+          {% when 'live' %}{% assign nav_title = 'Live e tour' %}
+          {% when 'session' %}{% assign nav_title = 'Registrazioni' %}
+          {% when 'projects' %}{% assign nav_title = 'Progetti' %}
+          {% when 'contact' %}{% assign nav_title = 'Contatti' %}
+        {% endcase %}
+        {% assign nav_url = item.url | prepend: '/it' %}
+      {% endif %}
       {% if page.is_home %}
-        <a{% if item.slug == 'contact' %} class="nav-contact"{% endif %} href="#{{ item.slug }}" data-target="{{ item.slug }}"{% if item.slug == 'home' %} aria-current="location"{% endif %}>{{ item.title }}</a>
+        <a{% if item.slug == 'contact' %} class="nav-contact"{% endif %} href="#{{ item.slug }}" data-target="{{ item.slug }}"{% if item.slug == 'home' %} aria-current="location"{% endif %}>{{ nav_title }}</a>
       {% elsif item.slug == 'home' or item.has_detail == false %}
-        <a{% if item.slug == 'contact' %} class="nav-contact"{% endif %} href="{{ root_url }}#{{ item.slug }}" data-target="{{ item.slug }}">{{ item.title }}</a>
+        <a{% if item.slug == 'contact' %} class="nav-contact"{% endif %} href="{{ root_url }}#{{ item.slug }}" data-target="{{ item.slug }}">{{ nav_title }}</a>
       {% else %}
-        <a href="{{ item.url | relative_url }}" data-target="{{ item.slug }}"{% if page.permalink == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+        <a href="{{ nav_url | relative_url }}" data-target="{{ item.slug }}"{% if page.section_slug == item.slug %} aria-current="page"{% endif %}>{{ nav_title }}</a>
       {% endif %}
     {% endfor %}
+    {% if opposite_page %}
+      {% if page.lang == 'it' %}
+        <a href="{{ opposite_page.url | relative_url }}" hreflang="en" data-language-switch="en">English</a>
+      {% else %}
+        <a href="{{ opposite_page.url | relative_url }}" hreflang="it" data-language-switch="it">Italiano</a>
+      {% endif %}
+    {% endif %}
   </nav>
 </header>

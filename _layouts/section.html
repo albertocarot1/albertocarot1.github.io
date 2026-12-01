@@ -9,7 +9,11 @@ layout: default
   <div class="detail-content">
     {{ content }}
   </div>
-  <nav class="detail-bottom-nav" aria-label="Section navigation">
-    <a href="{{ '/' | relative_url }}#{{ page.section_slug }}">← Return to the homepage</a>
+  <nav class="detail-bottom-nav" aria-label="{% if page.lang == 'it' %}Navigazione della sezione{% else %}Section navigation{% endif %}">
+    {% if page.lang == 'it' %}
+      <a href="{{ '/it/' | relative_url }}#{{ page.section_slug }}">← Torna alla homepage</a>
+    {% else %}
+      <a href="{{ '/' | relative_url }}#{{ page.section_slug }}">← Return to the homepage</a>
+    {% endif %}
   </nav>
 </article>

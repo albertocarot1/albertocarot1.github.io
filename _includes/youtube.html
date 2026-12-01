@@ -1,6 +1,6 @@
 <div class="video-embed">
   {% assign video_title = include.title | default: 'YouTube video' %}
-  <a class="video-embed__placeholder" href="https://www.youtube.com/watch?v={{ include.id | escape }}" target="_blank" rel="noopener noreferrer" data-youtube-id="{{ include.id | escape }}" data-youtube-title="{{ video_title | escape }}" aria-label="Play {{ video_title | escape }} on YouTube">
+  <a class="video-embed__placeholder" href="https://www.youtube.com/watch?v={{ include.id | escape }}" target="_blank" rel="noopener noreferrer" data-youtube-id="{{ include.id | escape }}" data-youtube-title="{{ video_title | escape }}" aria-label="{% if page.lang == 'it' %}Riproduci {{ video_title | escape }} su YouTube{% else %}Play {{ video_title | escape }} on YouTube{% endif %}">
     <img src="https://i.ytimg.com/vi/{{ include.id | escape }}/hqdefault.jpg" alt="" loading="lazy">
   </a>
 </div>

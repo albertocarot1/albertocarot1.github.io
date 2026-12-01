@@ -35,6 +35,7 @@ The generated site is written to `_site/`.
 | `_data/live.yml` | Upcoming and past concerts, highlights, and shared-stage lists |
 | `_data/projects.yml` | Portfolio releases, current projects, and past projects |
 | `_data/credits.yml` | Testimonials from clients and bandmates |
+| `_data/it.yml` | Italian translations for shared interface and live-event text |
 | `_data/session_samples.yml` | Audio examples shown on the Recording page |
 | `_data/studio.yml` | Recording and drum gear lists |
 | `_pages/*.md` | About, Live & Tours, Recording, Projects, Contact, and Privacy content |
@@ -43,6 +44,12 @@ The generated site is written to `_site/`.
 | `assets/images/` | Photos and artwork |
 | `assets/css/style.scss` | Custom styles |
 | `samples/` | MP3 files used by the session audio player |
+
+## Languages
+
+The site is available in English and Italian. English pages keep their existing URLs; Italian pages are published under `/it/`. The page template defaults to Italian when the browser's primary language is Italian and otherwise to English. This uses browser language, not IP-based country detection, so it may not match a visitor's physical location. Automatic redirects only happen when a matching page exists in the other language; pages without a translation stay at their original URL.
+
+Visitors can use the language links in the navigation or footer to switch languages where a matching page exists. Their choice is saved in browser storage and takes precedence over automatic language selection. Italian page sources live in `_pages/it-*.md`, with the Italian homepage at `it/index.html`; shared navigation and interface labels are localized in `_includes/`. Audio samples are the same in both languages, and testimonials and music genre names remain in their original language.
 
 ## Adding live dates
 
