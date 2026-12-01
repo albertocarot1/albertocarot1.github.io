@@ -26,14 +26,60 @@ blockquote.philosophy p { margin:0; }
 .site-main { width:100%; }
 .skip-link { position:fixed; top:-100px; left:12px; z-index:2000; padding:12px; color:#101010; background:#fff; }
 .skip-link:focus { top:12px; }
-.site-header { position:fixed; top:0; inset-inline:0; z-index:1000; height:var(--nav-height); display:flex; align-items:center; gap:calc(var(--navigation-gap) + 8px); padding:0 clamp(16px,4vw,60px); background:rgba(19,19,19,.96); border-bottom:2px solid var(--accent); backdrop-filter:blur(14px); }
+.site-header { --header-padding-x:clamp(16px,4vw,60px); --language-switch-width:clamp(38px,7vw,54px); --language-switch-height:clamp(30px,4.5vw,34px); --language-switch-right:max(4px,calc((var(--nav-height) - var(--language-switch-height))/2)); --language-switch-gap:8px; position:fixed; top:0; inset-inline:0; z-index:1000; height:var(--nav-height); display:flex; align-items:center; gap:calc(var(--navigation-gap) + 8px); padding:0 var(--header-padding-x); background:rgba(19,19,19,.96); border-bottom:2px solid var(--accent); backdrop-filter:blur(14px); }
 .site-brand { flex:0 0 auto; font-family:'Dela Gothic One',sans-serif; font-size:var(--site-title-size); font-weight:400; line-height:.9; letter-spacing:.02em; text-transform:uppercase; color:#fff; text-decoration:none; white-space:nowrap; }
 .site-brand:hover { color:var(--accent); }
-.site-nav { display:flex; flex:1 1 auto; align-items:center; gap:var(--navigation-gap); height:100%; overflow-x:auto; overflow-y:hidden; scrollbar-width:thin; }
+.site-nav { display:flex; flex:1 1 auto; align-items:center; gap:var(--navigation-gap); height:100%; min-width:0; margin-right:calc(var(--language-switch-width) + var(--language-switch-right) - var(--header-padding-x) + var(--language-switch-gap)); overflow-x:auto; overflow-y:hidden; scrollbar-width:thin; }
 .site-nav a { flex:0 0 auto; display:inline-flex; align-items:center; height:100%; font-family:'Bricolage Grotesque',sans-serif; font-size:1rem; font-weight:700; white-space:nowrap; text-decoration:none; color:#e9e9e9; border-bottom:3px solid transparent; padding-top:10px; }
 .site-nav a:hover,.site-nav a[aria-current] { color:var(--accent); border-bottom-color:var(--accent); }
 .site-nav a.nav-contact { height:auto; padding:8px 14px; border:1px solid var(--accent); border-radius:4px; background:var(--accent); color:#111; }
 .site-nav a.nav-contact:hover,.site-nav a.nav-contact[aria-current] { border-color:#ffca58; background:#ffca58; color:#111; }
+.site-header > .language-switch {
+  position:absolute;
+  z-index:1100;
+  right:var(--language-switch-right);
+  top:50%;
+  display:inline-flex;
+  width:var(--language-switch-width);
+  height:var(--language-switch-height);
+  align-items:center;
+  justify-content:center;
+  gap:4px;
+  padding:4px 6px;
+  border:1px solid rgba(255,255,255,.38);
+  border-radius:7px;
+  font-family:'Bricolage Grotesque',sans-serif;
+  font-size:.78rem;
+  font-weight:700;
+  line-height:1;
+  color:#fff;
+  background:rgba(19,19,19,.92);
+  text-decoration:none;
+  white-space:nowrap;
+  box-shadow:0 3px 12px rgba(0,0,0,.22);
+  backdrop-filter:blur(8px);
+  transform:translateY(-50%);
+}
+.site-header > .language-switch .language-switch__flag {
+  font-size:.78rem;
+  line-height:1;
+}
+.site-header > .language-switch:hover {
+  border-color:var(--accent);
+  color:var(--accent);
+}
+.footer-language-switch {
+  display:inline-flex;
+  align-items:center;
+  gap:4px;
+  padding:3px 6px;
+  border:1px solid rgba(255,255,255,.28);
+  border-radius:999px;
+  font-size:.78rem;
+  line-height:1;
+  white-space:nowrap;
+  text-decoration:none;
+}
 .site-nav a:focus-visible,.site-brand:focus-visible,.see-more:focus-visible,.section-heading h2 a:focus-visible { outline:3px solid #fff; outline-offset:3px; }
 .home-hero,.home-section { scroll-margin-top:calc(var(--nav-height) + 14px); }
 .home-hero { position:relative; isolation:isolate; overflow:hidden; min-height:calc(100vh - var(--nav-height)); display:flex; align-items:stretch; }
@@ -417,7 +463,7 @@ blockquote.philosophy p { margin:0; }
 @media (max-width:900px) { :root { --site-title-size:1.9rem; --max-prominent-font-size:2.53rem; --navigation-gap:17px; } .hero-inner { gap:35px; } }
 @media (max-width:690px) {
   :root { --nav-height:64px; --site-title-size:1.55rem; --max-prominent-font-size:2.06rem; --home-preview-gutter:22px; }
-  .site-header { padding:0 14px; }
+  .site-header { --header-padding-x:14px; }
   .site-brand { line-height:.82; white-space:normal; }
   .site-brand span { display:block; }
   .site-nav a { font-size:.9rem; }
@@ -432,6 +478,9 @@ blockquote.philosophy p { margin:0; }
   .preview-grid .preview-card:nth-child(n+3) { display:none; }
   .live-preview-row { grid-template-columns:1fr; gap:2px; }
   .detail-page { padding:0 20px 75px; }
+}
+@media (max-width:690px) {
+  .site-header > .language-switch .language-switch__flag { display:none; }
 }
 @media (max-width:760px) {
   .session-feature { grid-template-columns:1fr; gap:20px; }

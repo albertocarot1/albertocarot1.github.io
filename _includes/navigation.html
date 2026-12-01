@@ -28,12 +28,12 @@
         <a href="{{ nav_url | relative_url }}" data-target="{{ item.slug }}"{% if page.section_slug == item.slug %} aria-current="page"{% endif %}>{{ nav_title }}</a>
       {% endif %}
     {% endfor %}
-    {% if opposite_page %}
-      {% if page.lang == 'it' %}
-        <a href="{{ opposite_page.url | relative_url }}" hreflang="en" data-language-switch="en">English</a>
-      {% else %}
-        <a href="{{ opposite_page.url | relative_url }}" hreflang="it" data-language-switch="it">Italiano</a>
-      {% endif %}
-    {% endif %}
   </nav>
+  {% if opposite_page %}
+    {% if page.lang == 'it' %}
+      <a class="language-switch" href="{{ opposite_page.url | relative_url }}" hreflang="en" data-language-switch="en" aria-label="Switch to English"><span class="language-switch__flag" aria-hidden="true">🇬🇧</span><span>EN</span></a>
+    {% else %}
+      <a class="language-switch" href="{{ opposite_page.url | relative_url }}" hreflang="it" data-language-switch="it" aria-label="Passa all'italiano"><span class="language-switch__flag" aria-hidden="true">🇮🇹</span><span>IT</span></a>
+    {% endif %}
+  {% endif %}
 </header>
