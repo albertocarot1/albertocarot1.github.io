@@ -49,8 +49,8 @@
         const otherField = field === 'mix' ? 'grid' : 'mix';
         const value = selectedVariant[field];
         const label = field === 'grid'
-          ? (isItalian ? (value ? 'con griglia' : 'senza griglia') : (value ? 'grid' : 'no grid'))
-          : (isItalian ? (value === 'raw' ? 'grezzo' : 'mixato') : value);
+          ? (isItalian ? (value ? 'quantizzata' : 'non quantizzata') : (value ? 'grid' : 'no grid'))
+          : (isItalian ? (value === 'raw' ? 'raw' : 'mixata') : value);
         const hasAlternative = variants.some((variant) => (
           variant[field] !== value && variant[otherField] === selectedVariant[otherField]
         ));
@@ -58,8 +58,8 @@
         control.textContent = label;
         control.disabled = !hasAlternative;
         const nextLabel = field === 'grid'
-          ? (isItalian ? (value ? 'senza griglia' : 'con griglia') : (value ? 'no grid' : 'grid'))
-          : (isItalian ? (value === 'raw' ? 'mixato' : 'grezzo') : (value === 'raw' ? 'mixed' : 'raw'));
+          ? (isItalian ? (value ? 'non quantizzata' : 'quantizzata') : (value ? 'no grid' : 'grid'))
+          : (isItalian ? (value === 'raw' ? 'mixata' : 'raw') : (value === 'raw' ? 'mixed' : 'raw'));
         const description = hasAlternative
           ? (isItalian ? `Seleziona ${nextLabel}` : `Click to switch to ${nextLabel}`)
           : (isItalian ? 'Non sono disponibili altre versioni' : 'No alternate version available');

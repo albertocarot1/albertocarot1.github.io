@@ -10,7 +10,7 @@ hero_image: /assets/images/live-background.webp
 image_darkness: 0.55
 ---
 
-Disponibile per concerti e tour, dai piccoli club ai grandi eventi. Arrivo preparato, studio il repertorio e suono per la canzone. Qui sotto trovi le date recenti; poi [scrivimi per un concerto o un tour](/it/?type=touring#contact).
+Disponibile per concerti e tour, dai piccoli club ai grandi eventi. Qui sotto trovi le date recenti; poi [scrivimi per un concerto o un tour](/it/?type=touring#contact).
 
 <!-- home-cut -->
 

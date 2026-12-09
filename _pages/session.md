@@ -9,7 +9,7 @@ image_darkness: 0.55
 ---
 
 <div class="session-overview" markdown="1">
-Need a session drummer? I’m available for **in-person studio sessions** at your studio or mine, and for **remote drum tracks** recorded in my own studio and delivered online. I record acoustic drum parts for rock, pop, punk and metal songs, tailored to your music.
+Need a session drummer? I’m available for **in-person studio sessions** at your studio or mine, and for **remote drum tracks** recorded in my own studio and delivered online. I mainly record acoustic drum parts for rock, pop, and metal songs, tailored to your music.
 </div>
 
 My drums are on releases by Gremlin Special, Effigy and P(a)fanner's Flying Donkeys.
@@ -18,7 +18,7 @@ My drums are on releases by Gremlin Special, Effigy and P(a)fanner's Flying Donk
 
 ## How I Work
 
-I write and record drum parts for **rock**, **pop**, **punk** and **metal** songs on a real acoustic kit. I've been drumming since 2006, but that was only the beginning: wanting to release my own songs pushed me to learn guitar, bass and singing too.
+I write and record drum parts for **rock**, **pop**, and **metal** songs on a real acoustic kit. I've been drumming since 2006, but that was only the beginning: wanting to release my own songs pushed me to learn guitar, bass and singing too.
 
 It shows in my drum parts, which leave space for each instrument but step forward when the song calls for it. Fast and heavy, slow and soft, or slow and heavy? Your song gets the drum part it needs to sound even more authentic.
 
@@ -82,7 +82,7 @@ My drums are on {% for i in released %}{% if forloop.first %}{% elsif forloop.la
 
 ## Styles
 
-I'm comfortable with all types of rock: soft rock and pop, hard rock, blues, punk, and metal both slow and fast, up to power and thrash beats. Heavy blast beats are the one thing I leave out.
+I'm comfortable with many areas of rock and metal, including soft rock and pop rock, hard rock, blues rock, punk, doom, stoner, grunge, speed/power metal, and thrash. More extreme subgenres can also be possible, depending on the song and the references you provide.
 
 Want a taste of my drumming style? Have a look at [my YouTube channel](https://www.youtube.com/@albecarolimusic).
 

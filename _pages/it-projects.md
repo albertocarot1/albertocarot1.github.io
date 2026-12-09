@@ -10,11 +10,11 @@ hero_image: /assets/images/projects-background.webp
 image_darkness: 0.55
 ---
 
-Dischi, collaborazioni e progetti in corso. Scopri alcune uscite e il mio contributo, dalla batteria e composizione fino a registrazione, mixaggio e mastering.
-
-Con Effigy abbiamo vinto il concorso Piazza Bertoldi a San Marino nel 2024: il premio era la registrazione di un brano in uno studio professionale.
+Dischi, collaborazioni e progetti in corso. Dalla batteria e composizione, fino a registrazione, mixaggio e mastering.
 
 <!-- home-cut -->
+
+Con Effigy abbiamo vinto il contest live in Piazza Bertoldi a San Marino nel 2024: il premio era la registrazione di un brano in uno studio professionale.
 
 <style>
 .role-badge { display:inline-block; font-size:.72em; font-weight:600; letter-spacing:.04em; padding:3px 9px; border-radius:3px; margin:2px 3px 2px 0; white-space:nowrap; text-transform:uppercase; }

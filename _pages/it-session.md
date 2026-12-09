@@ -11,18 +11,18 @@ image_darkness: 0.55
 ---
 
 <div class="session-overview" markdown="1">
-Cerchi un batterista per una sessione? Sono disponibile per **sessioni in studio in presenza**, nel tuo studio o nel mio, e per **tracce di batteria da remoto**, registrate nel mio studio e consegnate online. Registro parti di batteria acustica per brani rock, pop, punk e metal, su misura per la tua musica.
+Cerchi un batterista per una sessione? Sono disponibile per **sessioni in studio in presenza**, nel tuo studio o nel mio, e per **tracce di batteria da remoto**, registrate nel mio studio e consegnate online. Registro parti di batteria acustica principalmente per brani rock, pop e metal, su misura per la tua musica.
 </div>
 
-Ho suonato nei dischi di Gremlin Special, Effigy e P(a)fanner's Flying Donkeys.
+Ho suonato nelle release di Gremlin Special, Effigy e P(a)fanner's Flying Donkeys.
 
 <!-- home-cut -->
 
 ## Il mio metodo
 
-Scrivo e registro parti di batteria per brani **rock**, **pop**, **punk** e **metal**, su una vera batteria acustica. Suono dal 2006, ma quello era solo l'inizio: il desiderio di pubblicare le mie canzoni mi ha spinto a imparare anche chitarra, basso e canto.
+Scrivo e registro parti di batteria per brani **rock**, **pop** e **metal**, su una vera batteria acustica. Ho iniziato con la batteria nel 2006, ma quello era solo l'inizio: il desiderio di pubblicare le mie canzoni mi ha spinto a imparare anche chitarra, basso e canto.
 
-Le mie parti lasciano spazio agli altri strumenti, ma si fanno avanti quando la canzone lo chiede. Un brano veloce e pesante, lento e delicato o lento e pesante? Troveremo la parte giusta per renderlo ancora più autentico.
+Le mie parti lasciano spazio agli altri strumenti, ma si fanno avanti quando la canzone lo chiede. Un brano veloce e pesante, lento e delicato o lento e pesante? Troveremo la parte di batteria che merita.
 
 <blockquote class="philosophy"><p>Nessuno è mai uscito da un concerto dicendo: «A quella canzone servivano più fill!»</p></blockquote>
 
@@ -31,12 +31,12 @@ Il mio approccio alla scrittura, registrazione e al mixaggio delle parti di batt
 <ul class="core-principles">
   <li><strong>Al servizio della musica.</strong> Ogni scelta, dalla parte che scrivo al modo in cui la registro, deve servire la canzone e l'intenzione dell'artista. La tecnica non è mai un fine in sé.</li>
   <li><strong>Fidarsi dell'orecchio.</strong> Frequenze di accordatura, materiali dei fusti, risposta in frequenza dei microfoni, misuratori di loudness ed equalizzatori o compressori preimpostati sono punti di partenza utili. Ma il riferimento più importante è ciò che senti davvero e ciò che sentirà chi ascolta.</li>
-  <li><strong>Il meno è meglio, finché non lo è più.</strong> L'obiettivo è la chiarezza e l'impatto. A volte significa suonare in modo essenziale, altre volte spingere una sezione al limite. Capire la differenza è un percorso ed è ciò che amo della composizione. Puoi anche dirmi cosa immagini: troverò i punti in cui la canzone ha bisogno di respirare e quelli in cui deve colpire.</li>
+  <li><strong>Less is more, finché non lo è più.</strong> L'obiettivo è la chiarezza e l'impatto. A volte significa suonare in modo essenziale, altre volte spingere una sezione al limite. Capire la differenza è ciò che amo della composizione. Puoi anche dirmi cosa immagini: troverò i punti in cui la canzone ha bisogno di respirare e quelli in cui deve colpire.</li>
   <li><strong>Suono acustico, precisione digitale.</strong> Suono una batteria vera, in una stanza vera, con o senza metronomo: il groove nasce dall'esecuzione. Se vuoi più precisione, allineo le tracce alla griglia nella DAW senza perdere il groove.</li>
 </ul>
 
 <section class="session-feature session-feature--image-right session-feature--flow">
-  <div class="session-feature__media">{% include figure.html image_path="/assets/images/session-drum-chart.webp" alt="Alberto scrive la struttura di un brano su uno spartito per batteria" caption="" %}</div>
+  <div class="session-feature__media">{% include figure.html image_path="/assets/images/session-drum-chart.webp" alt="" caption="" %}</div>
   <div class="session-feature__content" markdown="1">
 ### Cosa mi serve
 
@@ -82,7 +82,7 @@ La mia batteria è presente in {% for i in released %}{% if forloop.first %}{% e
 
 ## Generi
 
-Mi trovo a mio agio con tutti i generi rock: soft rock e pop, hard rock, blues, punk e metal, lento o veloce, fino a power e thrash. I blast beat più estremi sono l'unica cosa che evito.
+Mi trovo a mio agio con pop, e diverse aree di rock e metal: soft rock e pop rock, hard rock, blues rock, punk, doom, stoner, grunge, speed/power metal e thrash. Anche i sottogeneri più estremi sono valutabili in base al brano e ai riferimenti che mi invii.
 
 Vuoi ascoltare il mio stile? Dai un'occhiata al [mio canale YouTube](https://www.youtube.com/@albecarolimusic).
 
@@ -91,14 +91,14 @@ Vuoi ascoltare il mio stile? Dai un'occhiata al [mio canale YouTube](https://www
   <div class="session-feature__content" markdown="1">
 ## La batteria
 
-Nel mio studio registro con una **Gretsch Catalina Maple** (22/10/12/16") e pelli **Evans**. Per il rullante scelgo una **Gretsch** in acero 14x6 dal suono caldo, una **Pearl** in acciaio 14x5,5 per maggiori armonici o una **Dixon** piccolo in acero 14x3,5 per un suono più diretto. Uso piatti **Paiste**, **UFIP**, **Zildjian** e **Zultan**, alternando un doppio pedale **Pearl Eliminator** e un singolo **DW7000**.
+Nel mio studio registro con una **Gretsch Catalina Maple** (22/10/12/16") e pelli **Evans**. Per il rullante scelgo un **Gretsch** in acero 14x6 se serve un suono caldo, un **Pearl** in acciaio 14x5,5 per maggiori armonici o un **Dixon** piccolo in acero 14x3,5 per un suono più diretto. Uso piatti **Paiste**, **UFIP**, **Zildjian** e **Zultan**, alternando un doppio pedale **Pearl Eliminator** e un singolo **DW7000**.
 
 Ecco l'elenco completo della strumentazione, per il live e lo studio:
 
 <div class="gear-grid">
 {% for cat in site.data.studio.drum_gear %}
 <div class="gear-block">
-  <h4>{% if cat.category == 'Drum Kit' %}Batteria{% elsif cat.category == 'Cymbals' %}Piatti{% elsif cat.category == 'Hardware' %}Ferramenta{% else %}{{ cat.category }}{% endif %}</h4>
+  <h4>{% if cat.category == 'Drum Kit' %}Batteria{% elsif cat.category == 'Cymbals' %}Piatti{% elsif cat.category == 'Hardware' %}Hardware{% else %}{{ cat.category }}{% endif %}</h4>
   <ul class="gear-list">{% for item in cat.items %}<li>{{ item }}</li>{% endfor %}</ul>
 </div>
 {% endfor %}
@@ -114,9 +114,9 @@ Ti serve un batterista in sala? Posso raggiungerti nel tuo studio oppure ospitar
 
 Per le tracce da remoto registro nel mio studio, che uso dal 2022, e consegno i file online. Per le sessioni in presenza possiamo registrare nel tuo studio o nel mio.
 
-Mi assicuro che il suono della batteria sia a posto fin dall'inizio: accordo rullante e fusti in base al brano (uso TuneBOT per accordature precise) e risolvo risonanze e rumori **prima** che arrivino ai microfoni.
+Mi assicuro che il suono della batteria sia giusto fin dall'inizio: accordo rullante e fusti in base al brano (uso TuneBOT per accordature precise) e risolvo risonanze e rumori **prima** che arrivino ai microfoni.
 
-I microfoni passano da un'interfaccia audio a **8 canali** con preamplificatori trasparenti. Registro e mixo con Reaper, ma posso esportare le tracce per qualsiasi DAW.
+I microfoni passano da un'interfaccia audio a **8 canali** con preamplificatori trasparenti MIDAS. Registro e mixo con Reaper, ma posso esportare le tracce per qualsiasi DAW.
 
 <section class="session-feature session-feature--image-right session-feature--flow session-feature--room-photo">
   <div class="session-feature__media">{% include figure.html image_path="/assets/images/session-studio-room.webp" alt="Lo studio di Alberto" caption="" %}</div>

@@ -14,7 +14,7 @@
           <span class="session-player__title">{{ sample.title | escape }}</span>
           <div class="session-player__tags" aria-label="{% if page.lang == 'it' %}Dettagli della registrazione{% else %}Recording details{% endif %}">
             <button class="session-player__tag" type="button" data-variant-control="mix">{{ sample.mix | escape }}</button>
-            <button class="session-player__tag" type="button" data-variant-control="grid">{% if sample.grid %}{% if page.lang == 'it' %}con griglia{% else %}grid{% endif %}{% else %}{% if page.lang == 'it' %}senza griglia{% else %}no grid{% endif %}{% endif %}</button>
+            <button class="session-player__tag" type="button" data-variant-control="grid">{% if sample.grid %}{% if page.lang == 'it' %}quantizzata{% else %}grid{% endif %}{% else %}{% if page.lang == 'it' %}non quantizzata{% else %}no grid{% endif %}{% endif %}</button>
           </div>
           <div class="session-player__volume" data-volume>
             <button class="session-player__volume-toggle" type="button" data-volume-toggle aria-label="{% if page.lang == 'it' %}Mostra il controllo del volume{% else %}Show volume control{% endif %}" aria-expanded="false">
