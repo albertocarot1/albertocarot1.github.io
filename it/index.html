@@ -39,7 +39,7 @@ description: Batterista live e in studio con base a Cesena, disponibile per conc
 </section>
 {% endif %}
 
-{% assign homepage_section_order = "about,live,session,projects,contact" | split: "," %}
+{% assign homepage_section_order = "about,session,live,projects,contact" | split: "," %}
 {% for section_slug in homepage_section_order %}
   {% assign item = site.data.navigation.main | where: 'slug', section_slug | first %}
   {% assign section_page = site.pages | where: 'section_slug', section_slug | where: 'lang', 'it' | first %}
@@ -48,10 +48,10 @@ description: Batterista live e in studio con base a Cesena, disponibile per conc
     {% assign nav_title = item.title %}
     {% case item.slug %}
       {% when 'about' %}{% assign nav_title = 'Chi sono' %}
-      {% when 'live' %}{% assign nav_title = 'Live e tour' %}
       {% when 'session' %}{% assign nav_title = 'Registrazioni' %}
+      {% when 'live' %}{% assign nav_title = 'Live e tour' %}
       {% when 'projects' %}{% assign nav_title = 'Progetti' %}
-      {% when 'contact' %}{% assign nav_title = 'Contatti' %}
+      {% when 'contact' %}{% assign nav_title = 'Contatta' %}
     {% endcase %}
     {% assign italian_url = item.url | prepend: '/it' %}
     <section class="home-section home-section--{{ item.slug }}" id="{{ item.slug }}" aria-labelledby="heading-{{ item.slug }}">
@@ -68,7 +68,7 @@ description: Batterista live e in studio con base a Cesena, disponibile per conc
           </div>
         </div>
         {% if item.slug == 'session' %}
-          {% include session-audio-samples.html id="session-home" heading="Ascolta alcuni esempi di batteria" %}
+          {% include session-audio-samples.html %}
         {% endif %}
         {% include home-highlights.html section=item.slug %}
       </div>

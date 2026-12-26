@@ -1,6 +1,6 @@
 ---
 permalink: /it/contact/
-title: "Contatti"
+title: "Contatta"
 description: "Contatta Alberto Caroli per concerti, tour, sessioni in studio o tracce di batteria da remoto."
 layout: section
 lang: it

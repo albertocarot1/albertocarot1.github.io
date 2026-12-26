@@ -11,28 +11,25 @@ image_darkness: 0.55
 ---
 
 <div class="session-overview" markdown="1">
-Cerchi un batterista per una sessione? Sono disponibile per **sessioni in studio in presenza**, nel tuo studio o nel mio, e per **tracce di batteria da remoto**, registrate nel mio studio e consegnate online. Registro parti di batteria acustica principalmente per brani rock, pop e metal, su misura per la tua musica.
+Cerchi un batterista per una sessione? Sono disponibile per **sessioni in studio in presenza**, nel tuo studio o nel mio, e per **tracce di batteria da remoto**, registrate nel mio studio e consegnate online.
 </div>
-
-Ho suonato nelle release di Gremlin Special, Effigy e P(a)fanner's Flying Donkeys.
-
 <!-- home-cut -->
 
 ## Il mio metodo
 
-Scrivo e registro parti di batteria per brani **rock**, **pop** e **metal**, su una vera batteria acustica. Ho iniziato con la batteria nel 2006, ma quello era solo l'inizio: il desiderio di pubblicare le mie canzoni mi ha spinto a imparare anche chitarra, basso e canto.
+Scrivo e registro parti di batteria per brani **rock**, **pop** e **metal** dal 2006.
 
-Le mie parti lasciano spazio agli altri strumenti, ma si fanno avanti quando la canzone lo chiede. Un brano veloce e pesante, lento e delicato o lento e pesante? Troveremo la parte di batteria che merita.
+Le mie parti lasciano spazio ed esaltano agli altri strumenti, ma si fanno avanti quando la canzone lo chiede. Un brano veloce e pesante, lento e delicato o lento e pesante? Troveremo la parte di batteria e il suono che merita.
 
 <blockquote class="philosophy"><p>Nessuno è mai uscito da un concerto dicendo: «A quella canzone servivano più fill!»</p></blockquote>
 
 Il mio approccio alla scrittura, registrazione e al mixaggio delle parti di batteria segue alcuni principi:
 
 <ul class="core-principles">
-  <li><strong>Al servizio della musica.</strong> Ogni scelta, dalla parte che scrivo al modo in cui la registro, deve servire la canzone e l'intenzione dell'artista. La tecnica non è mai un fine in sé.</li>
-  <li><strong>Fidarsi dell'orecchio.</strong> Frequenze di accordatura, materiali dei fusti, risposta in frequenza dei microfoni, misuratori di loudness ed equalizzatori o compressori preimpostati sono punti di partenza utili. Ma il riferimento più importante è ciò che senti davvero e ciò che sentirà chi ascolta.</li>
-  <li><strong>Less is more, finché non lo è più.</strong> L'obiettivo è la chiarezza e l'impatto. A volte significa suonare in modo essenziale, altre volte spingere una sezione al limite. Capire la differenza è ciò che amo della composizione. Puoi anche dirmi cosa immagini: troverò i punti in cui la canzone ha bisogno di respirare e quelli in cui deve colpire.</li>
-  <li><strong>Suono acustico, precisione digitale.</strong> Suono una batteria vera, in una stanza vera, con o senza metronomo: il groove nasce dall'esecuzione. Se vuoi più precisione, allineo le tracce alla griglia nella DAW senza perdere il groove.</li>
+  <li><strong>Al servizio della musica.</strong> Ogni scelta, dalla parte che scrivo al modo in cui la registro, deve servire la canzone e l'intenzione dell'artista.</li>
+  <li><strong>Fidarsi dell'orecchio.</strong> Frequenze di accordatura, materiali dei fusti, risposta in frequenza dei microfoni, misuratori di loudness sono punti di partenza utili. Ma il riferimento più importante è ciò che senti davvero e ciò che sentirà chi ascolta.</li>
+  <li><strong>Less is more, finché non lo è più.</strong> L'obiettivo è la chiarezza e l'impatto. A volte significa suonare in modo essenziale, altre volte spingere una sezione al limite, in base a quello che chiede il pezzo. Puoi anche dirmi cosa immagini: troverò i punti in cui la canzone ha bisogno di respirare e quelli in cui deve colpire.</li>
+  <li><strong>Suono acustico, precisione digitale.</strong> Suono una batteria vera, in una stanza vera (con o senza metronomo): il groove nasce dall'esecuzione. Se vuoi più precisione, allineo le tracce alla griglia nella DAW senza perdere il groove.</li>
 </ul>
 
 <section class="session-feature session-feature--image-right session-feature--flow">
@@ -56,11 +53,11 @@ Tracce di batteria di qualità, registrate in modo trasparente a **48 kHz/24 bit
 
 Se lo desideri, posso anche **allineare l'esecuzione alla griglia** e/o consegnare **stem pre-mixati**, così parti dal suono concordato per il brano.
 
-I tempi di consegna sono di circa 3 giorni e includono 2 revisioni. Hai una scadenza più vicina? [Chiedimi pure](/it/?type=remote#contact).
+I tempi di consegna sono di circa 3 giorni e includono 2 revisioni. Hai una scadenza più vicina? [Dimmi pure!](/it/?type=remote#contact).
   </div>
 </section>
 
-{% include session-audio-samples.html id="session-page" heading="Ascolta alcuni esempi di batteria" %}
+{% include session-audio-samples.html %}
 
 ## Esperienza
 

@@ -9,18 +9,16 @@ image_darkness: 0.55
 ---
 
 <div class="session-overview" markdown="1">
-Need a session drummer? I’m available for **in-person studio sessions** at your studio or mine, and for **remote drum tracks** recorded in my own studio and delivered online. I mainly record acoustic drum parts for rock, pop, and metal songs, tailored to your music.
+Need a session drummer? I’m available for **in-person studio sessions** at your studio or mine, and for **remote drum tracks** recorded in my own studio and delivered online. 
 </div>
-
-My drums are on releases by Gremlin Special, Effigy and P(a)fanner's Flying Donkeys.
 
 <!-- home-cut -->
 
 ## How I Work
 
-I write and record drum parts for **rock**, **pop**, and **metal** songs on a real acoustic kit. I've been drumming since 2006, but that was only the beginning: wanting to release my own songs pushed me to learn guitar, bass and singing too.
+I write and record drum parts for **rock**, **pop**, and **metal** since 2006.
 
-It shows in my drum parts, which leave space for each instrument but step forward when the song calls for it. Fast and heavy, slow and soft, or slow and heavy? Your song gets the drum part it needs to sound even more authentic.
+The drum parts I play, leave space for each instrument, but step forward when the song calls for it. Fast and heavy, slow and soft, or slow and heavy? Your song gets the drum part it just needs to sound right.
 
 <blockquote class="philosophy">
   <p>Nobody ever left a gig saying, “That song really needed more fills!”</p>
@@ -60,7 +58,7 @@ Turnaround is typically 3 days, with 2 revisions included. If you're on a tighte
   </div>
 </section>
 
-{% include session-audio-samples.html id="session-page" heading="Listen to drum examples" %}
+{% include session-audio-samples.html %}
 
 ## Track record
 

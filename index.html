@@ -12,7 +12,7 @@ permalink: /
     <div class="hero-copy">
       <p class="eyebrow">TOURING &amp; SESSION DRUMMER</p>
       <h1 id="home-heading">Drums that hit hard. Music that comes first.</h1>
-      <p class="hero-intro">Available for live shows and tours, in-person studio sessions, and remote drum tracks recorded in my own studio and delivered online. My core genres are rock, pop, and metal; see the Recording page for subgenres and examples.</p>
+      <p class="hero-intro">Available for live shows and tours, in-person studio sessions, and remote drum tracks recorded in my own studio and delivered online.</p>
       <nav class="hero-actions" aria-label="Drumming services">
         <a class="primary-action" href="{{ '/' | relative_url }}?type=touring#contact">Book me for a show or tour</a>
         <a class="secondary-action" href="{{ '/session/' | relative_url }}#in-person-studio-sessions">In-person studio sessions</a>
@@ -37,7 +37,7 @@ permalink: /
 </section>
 {% endif %}
 
-{% assign homepage_section_order = "about,live,session,projects,contact" | split: "," %}
+{% assign homepage_section_order = "about,session,live,projects,contact" | split: "," %}
 {% for section_slug in homepage_section_order %}
   {% assign item = site.data.navigation.main | where: 'slug', section_slug | first %}
   {% assign section_page = site.pages | where: 'permalink', item.url | first %}
@@ -57,7 +57,7 @@ permalink: /
           </div>
         </div>
         {% if item.slug == 'session' %}
-          {% include session-audio-samples.html id="session-home" heading="Listen to drum examples" %}
+          {% include session-audio-samples.html %}
         {% endif %}
         {% include home-highlights.html section=item.slug %}
       </div>

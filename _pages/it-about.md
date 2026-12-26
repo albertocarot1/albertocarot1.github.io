@@ -10,9 +10,7 @@ hero_image: /assets/images/alberto-caroli.webp
 image_darkness: 0.55
 ---
 
-Sono Alberto Caroli, batterista live e in studio di Cesena. Sono disponibile per concerti e tour, sessioni in studio in presenza e registrazioni di batteria da remoto, realizzate nel mio studio e consegnate online. Adoro trovare la parte giusta per valorizzare ogni brano, sul palco come in studio.
-
-Ho suonato davanti alla comunità di San Patrignano, per oltre 1.000 persone, e nel concerto finale del progetto VGDM di Michele Luppi 2025, dopo un anno di sessioni mensili come batterista.
+Sono Alberto Caroli, batterista live e da studio. Sono disponibile per concerti e tour, sessioni in studio in presenza e registrazioni di batteria da remoto, realizzate nel mio studio e consegnate online. 
 
 <!-- home-cut -->
 
@@ -23,7 +21,7 @@ Ho suonato davanti alla comunità di San Patrignano, per oltre 1.000 persone, e 
 
 Sono un batterista italiano e vivo a Cesena. Sono anche compositore, produttore, fonico, tecnico audio e luci. Rock, pop e metal sono i generi dove ho maggiore esperienza.
 
-So quanto lavoro ed emozioni stanno dietro una canzone e quanto possa essere delicato affidarla a qualcun altro. Per questo parto sempre dalla tua idea di quello che il pezzo vuole trasmettere.
+So quanto lavoro ed emozioni stanno dietro una canzone e quanto possa essere delicato affidarla a qualcun altro. Per questo parto sempre dalla tua idea di quello che il pezzo vuole trasmettere. Adoro trovare la parte giusta per valorizzare ogni brano, sul palco come in studio.
 
 ## Alla batteria e alla console
 

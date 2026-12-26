@@ -1,5 +1,4 @@
-<section class="session-samples" aria-labelledby="{{ include.id }}-heading">
-  <h3 class="session-samples__heading" id="{{ include.id }}-heading">{{ include.heading | default: "Listen to drum examples" | escape }}</h3>
+<section class="session-samples" aria-label="{% if page.lang == 'it' %}Esempi audio{% else %}Audio samples{% endif %}">
   <div class="session-samples__list">
     {% assign sample_titles = site.data.session_samples | map: "title" | uniq %}
     {% for sample_title in sample_titles %}
