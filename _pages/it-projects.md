@@ -39,6 +39,7 @@ Con Effigy abbiamo vinto il contest live in Piazza Bertoldi a San Marino nel 202
 .portfolio-card .card-body { padding:.85rem 1rem 1rem; }
 .portfolio-card h3 { margin:0 0 .2rem; font-size:1rem; }
 .portfolio-card .artist { font-size:.85em; opacity:.65; margin-bottom:.5rem; }
+.portfolio-card .release-date { font-size:.78em; opacity:.55; margin-bottom:.5rem; }
 .portfolio-card .roles { margin-top:.5rem; }
 .current-project,.past-project { background:rgba(255,255,255,.03); border-left:3px solid #f0a500; padding:1rem 1.2rem; border-radius:0 6px 6px 0; margin-bottom:1.2rem; }
 .past-project { border-color:#777; }
@@ -68,6 +69,9 @@ Con Effigy abbiamo vinto il contest live in Piazza Bertoldi a San Marino nel 202
       {% if item.link and item.link != "" %}<h3><a href="{{ item.link }}" target="_blank" rel="noopener">{{ item.title }}</a></h3>
       {% else %}<h3>{{ item.title }}</h3>{% endif %}
       <div class="artist">{{ item.artist }}</div>
+      {% if item.date and item.date != "" %}
+        <div class="release-date">{{ item.date }}</div>
+      {% endif %}
       <div class="roles">
         {% for role in item.roles %}
           {% assign role_label = role %}

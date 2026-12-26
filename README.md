@@ -124,6 +124,7 @@ portfolio:
     artist: "Artist or band name"
     link: "https://open.spotify.com/album/..."
     art: "/assets/images/portfolio/release-cover.webp"
+    date: "2026-12-18"
     roles:
       - drummer_studio
       - producer
