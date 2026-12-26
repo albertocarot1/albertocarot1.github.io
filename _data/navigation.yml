@@ -10,13 +10,13 @@ main:
     slug: about
     url: /about/
     has_detail: true
-  - title: "Live & Tours"
-    slug: live
-    url: /live/
-    has_detail: true
   - title: "Recording"
     slug: session
     url: /session/
+    has_detail: true
+  - title: "Live & Tours"
+    slug: live
+    url: /live/
     has_detail: true
   - title: "Projects"
     slug: projects

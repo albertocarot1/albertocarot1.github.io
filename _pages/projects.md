@@ -78,6 +78,11 @@ Live, Effigy won the Piazza Bertoldi contest in San Marino in 2024, and the priz
   opacity: 0.65;
   margin-bottom: 0.5rem;
 }
+.portfolio-card .release-date {
+  font-size: 0.78em;
+  opacity: 0.55;
+  margin-bottom: 0.5rem;
+}
 .portfolio-card .roles { margin-top: 0.5rem; }
 
 /* ── Current projects ── */
@@ -155,6 +160,9 @@ Live, Effigy won the Piazza Bertoldi contest in San Marino in 2024, and the priz
         <h3>{{ item.title }}</h3>
       {% endif %}
       <div class="artist">{{ item.artist }}</div>
+      {% if item.date and item.date != "" %}
+        <div class="release-date">{{ item.date | date: "%B %-d, %Y" }}</div>
+      {% endif %}
       <div class="roles">
         {% for role in item.roles %}
           {% assign role_key = role %}

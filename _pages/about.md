@@ -8,9 +8,7 @@ hero_image: /assets/images/alberto-caroli.webp
 image_darkness: 0.55
 ---
 
-I'm Alberto Caroli, a touring and session drummer based in Cesena, Italy. I'm available for live shows and tours, in-person studio sessions, and remote drum tracks recorded in my own studio and delivered online. I love to find the right part to serve the song, whether on stage or in the studio. Let's talk music!
-
-I've played in front of the San Patrignano community, for 1,000+ people, and for the final show of Michele Luppi's VGDM project after a year of monthly sessions as its drummer.
+I'm Alberto Caroli, a live and session drummer based in Cesena, Italy. I'm available for live shows and tours, in-person studio sessions, and remote drum tracks recorded in my own studio and delivered online.
 
 <!-- home-cut -->
 
@@ -19,13 +17,14 @@ I've played in front of the San Patrignano community, for 1,000+ people, and for
   <div class="session-feature__content" markdown="1">
 ## Hi, I'm Alberto
 
-I'm an Italian drummer based in Cesena. I am also a composer, producer, mixing, recording and lights engineer. From my experiences in studios and on stages, I found what I really love: the drop falling at the right moment, the chorus opening up, and the room feeling it together. Rock, pop, and metal are where I feel most at home, and I love working with people who care about the music as much as I do.
+I'm an Italian drummer based in Cesena. I am also a composer, producer, mixing, recording and lights engineer. From my experiences in studios and on stages, I found what I really love: the drop falling at the right moment, the chorus opening up, and the room feeling it together. Rock, pop, and metal are my core genres, and I love working with people who care about the music as much as I do.
 
-I know how much goes into a song, and how strange it can feel to hand it to someone else to play. That's why I like to start from your idea and work from there.
+I know how much goes into a song, and how strange it can feel to hand it to someone else to play. That's why I like to start from your idea and work from there. I love to find the right part to serve the song, whether on stage or in the studio. Let's talk music!
+
 
 ## Behind the kit and behind the console
 
-I play for the song, not for my ego. I'm happy to take direction, and I'm happy to bring ideas if you want them. I also pay attention to the details in the sound: why a snare cracks the way it does, why a room responds a certain way, and how all of that affects the feel of a take.
+I play for the song; I'm happy to take direction, and I'm happy to bring ideas if you want them. I also pay attention to the details in the sound: why a snare cracks the way it does, when a reverb is desirable and when not, and how all of that affects the feel of a take.
 
 My background in production, mixing, and mastering gives me a producer's ear behind the kit: I shape drum parts around the song and the overall sound, so they feel right and sit naturally in the mix.
   </div>

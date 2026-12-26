@@ -37,7 +37,7 @@ permalink: /
 </section>
 {% endif %}
 
-{% assign homepage_section_order = "about,live,session,projects,contact" | split: "," %}
+{% assign homepage_section_order = "about,session,live,projects,contact" | split: "," %}
 {% for section_slug in homepage_section_order %}
   {% assign item = site.data.navigation.main | where: 'slug', section_slug | first %}
   {% assign section_page = site.pages | where: 'permalink', item.url | first %}
@@ -57,7 +57,7 @@ permalink: /
           </div>
         </div>
         {% if item.slug == 'session' %}
-          {% include session-audio-samples.html id="session-home" heading="Listen to drum examples" %}
+          {% include session-audio-samples.html %}
         {% endif %}
         {% include home-highlights.html section=item.slug %}
       </div>

@@ -3,7 +3,7 @@
     <div class="preview-grid">
       {% for release in site.data.projects.portfolio limit: 3 %}
         <a class="preview-card" href="{{ release.link | default: '/projects/' | relative_url }}" {% if release.link and release.link != '' %}target="_blank" rel="noopener noreferrer"{% endif %}>
-          {% if release.art and release.art != '' %}<img src="{{ release.art | relative_url }}" alt="{{ release.title | escape }} artwork" loading="lazy">{% endif %}
+          {% if release.art and release.art != '' %}<img src="{{ release.art | relative_url }}" alt="{{ release.title | escape }} {% if page.lang == 'it' %}copertina{% else %}artwork{% endif %}" loading="lazy">{% endif %}
           <span class="preview-card-body"><strong>{{ release.title }}</strong><small>{{ release.artist }}</small></span>
         </a>
       {% endfor %}
